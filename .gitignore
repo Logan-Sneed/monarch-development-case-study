@@ -1,0 +1,22 @@
+# Text-only public case study. Site files, data, archives and all images stay private.
+*.sql
+*.sql.gz
+*.tar.gz
+*.zip
+*.bundle
+*.log
+.env
+wp-config*.php
+wp-content/
+uploads/
+screenshots/
+screenshots-raw/
+private/
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.webp
+*.mp4
+.DS_Store
+Thumbs.db
