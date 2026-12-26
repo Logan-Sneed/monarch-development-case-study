@@ -1,66 +1,96 @@
-# Architecture and Process Overview — Monarch Development Website (2024)
+# Architecture
 
-A high-level view of the site and of how its delivery was organized. A contracted developer built and configured the site. As project manager, I defined requirements and reviewed the developer's work. I did not design or build the technical components below.
+[Back to overview](../README.md)
 
-## Platform
+## Site map and information architecture
 
-| Layer | What was used |
-|---|---|
-| Content management | WordPress |
-| Page building | Elementor and Elementor Pro |
-| Dynamic content | Crocoblock JetEngine, JetElements and JetSmartFilters |
-| Theme | Hello Elementor, a minimal base theme that leaves layout to Elementor |
-| Hosting | HostArmada |
-
-## Elementor-based implementation
-
-Pages were built visually in Elementor rather than coded by hand. Shared templates kept the site consistent:
-
-- one site header and one footer;
-- popups, including the mobile menu and a site-wide contact tab;
-- reusable content sections.
-
-## Content structure
-
-The site navigation:
-
-```text
-Home
-├── Services        (individual service pages)
-├── Our Projects
-├── Resources       (company, FAQs, blog and related pages)
-└── Contact
+```mermaid
+flowchart LR
+    H[Home] --> S[Services]
+    H --> P[Our Projects]
+    H --> R[Resources]
+    H --> C[Contact]
+    S --> S1[Build for Sale]
+    S --> S2[Build for Rent]
+    S --> S3[Fee Building]
+    S --> S4[Land Development]
+    R --> R1[About Us]
+    R --> R2[FAQs]
+    R --> R3[Blog]
+    R --> R4[Work With Us]
 ```
 
-The site also includes privacy and terms pages.
+Privacy and terms pages sit outside the main menu.
 
-## Responsive presentation
+## Plugins and integrations
 
-Layouts adapt for desktop, tablet and phone. On phones, the main navigation collapses into a full-screen menu.
-
-## Historical integrations
-
-| Integration | Purpose in 2024 |
-|---|---|
-| Elementor forms | On-site inquiry forms |
-| CRM inquiry form | Embedded third-party form. Inquiries were delivered to the client's CRM. |
-| Map embed | Location map on the contact page |
-
-The current state of these integrations was not assessed for this case study.
-
-## Delivery process
-
-```text
-Requirements discovery → User stories with acceptance criteria
-    → Build by the contracted developer → Stakeholder reviews
-    → PM audit and testing → Client user acceptance testing → Launch → Handoff
+```mermaid
+flowchart TB
+    WP[WordPress] --> T[Hello Elementor theme]
+    WP --> EL[Elementor]
+    EL --> PRO[Elementor Pro]
+    PRO --> BUILDER[Theme builder:<br>header, footer, popup]
+    PRO --> FM[Forms]
+    EL --> JE[JetEngine<br>post listing]
+    JSF[JetSmartFilters<br>post search] --> JE
+    EL --> JX[JetElements<br>carousel, testimonials]
+    FM --> MAIL[Email notification]
+    EL --> CRM[ClickDimensions<br>embedded form]
+    CRM --> SVC[CRM vendor service]
+    EL --> MAP[Google My Maps embed]
+    WP --> SEO[Link Whisper,<br>XML sitemap, SEO plugins]
 ```
 
-## Responsibilities
+WordPress manages the content. Hello Elementor provides the theme, and Elementor controls the page layouts. Editors can change text and images without editing theme files. Maintaining the templates and filters also requires access to the relevant plugins.
 
-| Area | Owner |
+On the inquiry pages, the browser loads a form hosted by ClickDimensions. On the FAQ page, Elementor Pro validates the entry and requests an email notification. The two routes have separate acceptance checks.
+
+| Component | What it does on this site |
 |---|---|
-| Requirements, scope, schedule, acceptance criteria | Project manager (Logan Sneed) |
-| Stakeholder communication, reviews, testing, handoff | Project manager (Logan Sneed) |
-| Site build, configuration and technical setup | Contracted web developer |
-| Business content, branding and imagery | Monarch Development and the respective rights holders |
+| WordPress | Pages, posts, menus, media and user administration |
+| Hello Elementor | Minimal theme that leaves layout to Elementor |
+| Elementor | Page layout |
+| Elementor Pro | Site-wide header, footer and popup menu, navigation, forms |
+| JetEngine | One listing template, used on the home, FAQ and blog pages |
+| JetSmartFilters | Search over posts on the FAQ and blog pages |
+| JetElements | Carousels and testimonials |
+| Link Whisper, XML sitemap and SEO plugins | Internal linking and search basics |
+
+## Reusable components and responsive design
+
+```mermaid
+flowchart TB
+    subgraph G[Site-wide templates]
+        H[Header]
+        F[Footer]
+        M[Popup menu]
+    end
+    subgraph K[Service card pattern]
+        K1[Title] --> K2[Short description] --> K3[Read More]
+    end
+    K --> D[Desktop: four side by side]
+    K --> P[Phone: stacked]
+```
+
+- One header, one footer and one popup, each applied to the entire site. The header icon opens the popup as the phone menu.
+- Elementor's default breakpoints: phone up to 767px, tablet up to 1024px, desktop above that.
+- Separate show and hide settings per device on the header and main pages: desktop shows the full menu, tablet a menu toggle, and phone its own header with the popup menu.
+- The post grid displays three columns on desktop and one on a phone. On Blog and FAQs, search filters the grid as visitors type.
+- Brand color #76582F with white and black. Montserrat is the site font, and Oswald is set on many headings.
+- Custom CSS draws the angled shape behind the header logo.
+
+### Maintenance guide
+
+| Change | Where to edit | What to check |
+|---|---|---|
+| Update post cards | Shared JetEngine listing | Compare the grids on Home, FAQs and Blog. Test search on FAQs and Blog. |
+| Revise a service | Elementor column on Home and the corresponding service page | Compare the title, description and Read More destination with the Services menu. Check both the row and the phone stack. |
+| Change the contact invitation | Separate sections on 14 pages | Check each copy and its destination. |
+| Update navigation | Shared header and mobile popup | Open the desktop dropdown, tablet toggle and phone popup. Compare their destinations. |
+
+## Lead capture and routing
+
+| Form | Type | Where it goes |
+|---|---|---|
+| Lead inquiry on the home, build-for-sale, contact and work-with-us pages | Embedded ClickDimensions form | The CRM vendor's service |
+| Inquiry form on the FAQ page (name optional, email required) | Elementor Pro form | Configured to send an email notification |

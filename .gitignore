@@ -1,4 +1,4 @@
-# Text-only public case study. Site files, data, archives and all images stay private.
+# Site files, data and archives stay private. Only approved screenshots in docs/images/ are published.
 *.sql
 *.sql.gz
 *.tar.gz
@@ -17,6 +17,7 @@ private/
 *.png
 *.gif
 *.webp
+!docs/images/*.jpg
 *.mp4
 .DS_Store
 Thumbs.db

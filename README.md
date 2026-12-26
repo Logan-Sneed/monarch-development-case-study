@@ -1,65 +1,85 @@
-# Monarch Development — Website Implementation Case Study
+# Monarch Development | End-to-End WordPress Technology Implementation
 
-**Role:** Project Manager (consulting engagement) · **Delivery:** 2024 · **Outcome:** Client-accepted WordPress website, launched and handed over
+**Logan Sneed, PMP**
 
-## Project Overview
+I owned UX design and directed implementation for Monarch Development’s first website. I designed the navigation and cards, edited the WordPress front end in Elementor and managed delivery through client acceptance, launch and handoff in 2024. A contracted developer supported the WordPress build and technical configuration.
+
+| Project | |
+|---|---|
+| **Client** | [Monarch Development](https://www.linkedin.com/company/monarch-development/about/) |
+| **Project sponsor** | [Seth Martin](https://www.linkedin.com/in/seth-martin-865843318) |
+| **Industry** | Real estate development and construction |
+| **Location** | Nashville, Tennessee |
+| **Scope** | End-to-end WordPress website implementation |
+| **Business lines** | Building for sale, building for rent, fee building and land development |
+| **Outcome** | Launched, accepted by the client and handed over |
+
+My WordPress account recorded **43 Elementor revisions across 9 pages**. Those edits included service descriptions, headings, images, button labels and spacing. Verification covered **23 published pages and posts**.
+
+[Follow a requirement through delivery](docs/case-study.md#requirements-to-acceptance) · [Explore the WordPress stack](docs/architecture.md#plugins-and-integrations)
+
+![Home page on desktop](docs/images/home-desktop.jpg)
 
 | | |
 |---|---|
-| Project type | First company website, built from scratch |
-| Client | Monarch Development, a real-estate development company |
-| My role | Project manager |
-| Build | One contracted, outsourced web developer |
-| Outcome | Launched. Accepted by the client. Handed over. |
+| **Role** | Project Manager, Website Development, with ownership of UX design |
+| **Hands-on** | Information architecture, page layouts, service and team cards, Elementor front-end editing |
+| **Stack** | WordPress, Hello Elementor, Elementor, Elementor Pro, Crocoblock JetEngine, JetElements, JetSmartFilters |
+| **Integrations** | Embedded ClickDimensions form, Elementor Pro email notification, Google My Maps |
 
-Monarch Development is a real-estate development company. In 2024 it had no website. I managed the project that delivered its first one. A contracted developer built the site. I owned the path from requirements to client acceptance.
+## What I owned
 
-## My Responsibilities
+- **Information architecture and UX.** I designed the navigation to group the service pages under Services and About Us, FAQs, Blog and Work With Us under Resources. I designed the page layouts and team profiles.
+- **WordPress administration.** I coordinated the theme and plugins, edited page content in Elementor and worked with the developer on how the header, footer and mobile menu appeared across the site.
+- **Inquiry routing.** I coordinated two inquiry paths with the developer. The main pages embedded a ClickDimensions CRM form. On the FAQ page, Elementor Pro validated the email field and handled notifications.
+- **Basic SEO.** I worked on internal links between service, project and contact pages as well as backlinks.
+- **Acceptance and handoff.** I gathered requirements, hired and managed the developer and reviewed changes with the client through [acceptance and handoff](docs/case-study.md#delivery-and-handoff).
 
-- Gathered and clarified the client's requirements.
-- Planned the scope, schedule and budget, and managed them through delivery.
-- Kept the stakeholder register. Ran day-to-day communication with the client.
-- Sourced and coordinated the contracted developer.
-- Wrote the requirements as user stories with acceptance criteria.
-- Reviewed progress with the developer and the client.
-- Audited and tested the site before acceptance.
-- Led user acceptance testing with the client.
-- Coordinated launch, closed out the project and handed the site over.
+My [technical handoff guide](docs/architecture.md#reusable-components-and-responsive-design) shows which edits apply across the site and which require checking individual pages.
 
-## Delivery Approach
+## How it is built
 
-1. **Requirements.** I worked with the client to define the pages, audiences and content the site needed.
-2. **Backlog.** I turned the requirements into user stories with acceptance criteria.
-3. **Build and review.** The developer built the site in stages. I coordinated the work and reviewed progress with the developer and the client.
-4. **Quality.** I audited and tested the site before it went to the client.
-5. **Acceptance.** The client reviewed the site in user acceptance testing and accepted it.
-6. **Launch and handoff.** I coordinated the launch, closed out the engagement and handed the site over.
+```mermaid
+flowchart TB
+    WP[WordPress] --> E[Elementor pages]
+    E --> P[Elementor Pro]
+    E --> J[JetEngine post listing]
+    JS[JetSmartFilters search] --> J
+    E --> C[Embedded ClickDimensions form]
+    C --> V[CRM service]
+    P --> M[FAQ form]
+    M --> N[Email notification]
+    P --> T[Header, footer and phone menu]
+```
 
-## Project Outcome
+## Design across devices
 
-The WordPress site launched in 2024, was accepted by the client and was handed over. The engagement covered this first build; later optimization work was not part of the delivered scope.
+On desktop, the Services menu lists the four business lines. The home page puts the corresponding cards in one row. On a phone, the menu expands over the page and the cards stack in reading order.
 
-## Technology and Delivery Environment
+| Desktop | Phone |
+|---|---|
+| <img src="docs/images/navigation-desktop.jpg" alt="Desktop navigation with the Services menu open" width="530"> | <img src="docs/images/navigation-mobile.jpg" alt="Full-screen mobile menu" width="190"> |
+| <img src="docs/images/service-cards-desktop.jpg" alt="Four service cards side by side" width="530"> | <img src="docs/images/service-cards-mobile.jpg" alt="Service cards stacked" width="190"> |
 
-- **Platform:** WordPress with the Elementor page builder.
-- **Dynamic content:** Crocoblock JetEngine and related add-ons.
-- **Forms:** Elementor forms and an embedded CRM inquiry form.
+## Editing in Elementor
 
-The contracted developer built and configured the site. My role was project management: requirements, coordination, quality and acceptance. I did not write the site's code.
+I edited service descriptions and headings directly in Elementor. Each service card occupies one column with two heading widgets and a Read More button. In the editor view, the fixed Contact Us tab covers part of the fourth card.
 
-## Note on This Case Study
+![Elementor editor showing the section, columns and widgets behind the service cards](docs/images/elementor-editor-desktop.jpg)
 
-This case study describes the original 2024 project. No website files, screenshots or client assets are published here.
+## Technical verification
 
-Monarch Development is named only to identify the client. Naming the client does not imply endorsement of this case study.
+All **23 URLs loaded at four screen widths**. Each of the 92 requests returned HTTP 200. The browser recorded no horizontal scrolling, broken visible images or console errors. The [verification results](docs/case-study.md#technical-verification) cover navigation, card layouts, internal links and FAQ validation.
 
-## Additional Documentation
+## Go deeper
 
-- [Case study](docs/case-study.md): context, delivery and lessons learned.
-- [Architecture and process overview](docs/architecture.md): how the site and the delivery were organized.
+- [Delivery case study](docs/case-study.md): user journey, requirements to acceptance, UX walkthrough, handoff and verification.
+- [Architecture](docs/architecture.md): site map, plugins and integrations, reusable components and responsive settings.
 
 ---
 
-Logan Sneed · [LinkedIn](https://www.linkedin.com/in/logan-sneed/) · [GitHub](https://github.com/Logan-Sneed)
+Monarch Development's brand, content and imagery belong to the client and the respective rights holders. Product names belong to their owners. No open-source license is granted.
 
-Text © Logan Sneed. No open-source license is granted. Product names belong to their respective owners.
+[LinkedIn](https://www.linkedin.com/in/logan-sneed/) · [GitHub](https://github.com/Logan-Sneed)
+
+**Evidence note.** Visuals and verification results reflect a restored copy of the delivered website, including subsequent refinements. Supporting documentation was reconstructed from project records. External CRM and email delivery were outside the verification scope.
