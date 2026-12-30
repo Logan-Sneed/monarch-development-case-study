@@ -27,27 +27,31 @@ Monarch is a real estate development company in Nashville. It was trying to sell
 
 ### Requirements Analysis and Scope Management
 
-I ran discovery with the client and turned a business problem into requirements the developer could build against: explain four lines of business, show the company's work and people, and give a buyer or investor a way to make contact. The [requirements table](docs/case-study.md#1-requirements-analysis) sets out each need and how the site met it.
+Monarch had four lines of business and nowhere online to explain them. I ran discovery with the client and set the requirements: a page each for building for sale, building for rent, fee building and land development, pages for the company's projects and people, a map, a blog and ways to send an inquiry. That gave the developer a defined site to build. The [requirements table](docs/case-study.md#1-requirements-analysis) sets out each need and how the site met it.
 
 ### Information Architecture and UX/UI Design
 
-I owned the user experience. I organized the site around the four lines of business, grouped the remaining pages under Resources and kept Contact one step away, so an interested buyer can make an inquiry without hunting for it.
+A buyer or investor needed to find the right line of business quickly. I grouped the four services under one Services menu, put About Us, FAQs, Blog and Work With Us under Resources, and left Home, Our Projects and Contact at the top level. Each service also has its own card on the home page.
+
+I put Contact Us buttons on the service pages so that an interested visitor can make an inquiry from the page they are reading.
 
 ### Procurement, Vendor and Budget Management
 
-I sourced one outsourced developer, managed their work against the requirements, and controlled the project budget and schedule. The developer wrote and configured the site. I remained accountable for what was delivered to the client.
+The site needed a WordPress developer. I sourced one outsourced developer, managed their work and controlled the project budget and schedule. The developer handled the build and technical configuration, and I owned requirements, UX, client communication and handover. The [responsibility table](docs/case-study.md#3-procurement-and-vendor-management) shows the split.
 
 ### Stakeholder Management
 
-I worked with one client sponsor who made the decisions. I brought changes to the client for review and carried their feedback back to the developer until the site was accepted.
+One client sponsor, Seth Martin, made the decisions. The developer reported to me, and I reviewed changes with the client until the site was accepted, so the client dealt with one person who owned the delivery.
 
 ### Hands-On Implementation in Elementor
 
-I also edited the site myself in Elementor, refining headings, text, images, buttons and spacing across nine pages.
+I also edited the site myself. I rewrote headings and body text across nine pages, removed a testimonial section from Build for Rent and simplified About Us by removing seven buttons. I designed the team cards to show each person's name, role and professional profile link.
 
 ### User Acceptance Testing and Handover
 
-I took the site through user acceptance, launch and handover. It runs on standard WordPress and Elementor, so an editor can maintain it without rebuilding it.
+Inquiries had two routes. The Home, Build for Sale, Contact and Work With Us pages carried the CRM form, and the FAQ page had its own form that required an email address and was set to send an email notification.
+
+I took the site through user acceptance, launch and handover. The client received a WordPress and Elementor site with a shared header, footer and phone menu, which an editor can maintain using the [maintenance guide](docs/architecture.md#maintenance-guide).
 
 ## Delivery Lifecycle
 
