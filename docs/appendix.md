@@ -2,7 +2,7 @@
 
 [Back to the case study](case-study.md)
 
-These screens show the navigation, the service cards and the land buying criteria on desktop and phone.
+These screens show the UX/UI design on desktop and phone: navigation, service cards and the land buying criteria.
 
 | | Desktop | Phone |
 |---|---|---|

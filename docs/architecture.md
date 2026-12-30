@@ -2,7 +2,7 @@
 
 [Back to overview](../README.md)
 
-This page explains how the 2024 site was set up, so that whoever maintains it knows where to make changes.
+A handover is only useful if the client can maintain what they receive. This page records how the 2024 site was set up and where to make changes.
 
 ## Components
 
