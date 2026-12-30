@@ -35,21 +35,21 @@ A buyer or investor needed to find the right line of business quickly. I grouped
 
 I put Contact Us buttons on the service pages so that an interested visitor can make an inquiry from the page they are reading.
 
+Inquiries had two routes. The Home, Build for Sale, Contact and Work With Us pages carried the CRM form, and the FAQ page had its own form that required an email address and was set to send an email notification.
+
 ### Procurement, Vendor and Budget Management
 
 The site needed a WordPress developer. I sourced one outsourced developer, managed their work and controlled the project budget and schedule. The developer handled the build and technical configuration, and I owned requirements, UX, client communication and handover. The [responsibility table](docs/case-study.md#3-procurement-and-vendor-management) shows the split.
 
 ### Stakeholder Management
 
-One client sponsor, Seth Martin, made the decisions. The developer reported to me, and I reviewed changes with the client until the site was accepted, so the client dealt with one person who owned the delivery.
+One client sponsor, Seth Martin, made the decisions. The developer reported to me, and I reviewed changes with the client until the site was accepted.
 
 ### Hands-On Implementation in Elementor
 
 I also edited the site myself. I rewrote headings and body text across nine pages, removed a testimonial section from Build for Rent and simplified About Us by removing seven buttons. I designed the team cards to show each person's name, role and professional profile link.
 
 ### User Acceptance Testing and Handover
-
-Inquiries had two routes. The Home, Build for Sale, Contact and Work With Us pages carried the CRM form, and the FAQ page had its own form that required an email address and was set to send an email notification.
 
 I took the site through user acceptance, launch and handover. The client received a WordPress and Elementor site with a shared header, footer and phone menu, which an editor can maintain using the [maintenance guide](docs/architecture.md#maintenance-guide).
 
