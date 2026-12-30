@@ -30,7 +30,7 @@ At the time, Monarch Development didn't have a website, so I gathered requiremen
 flowchart TB
     A[1. Discovery<br>no website, four lines of business] --> B[2. Requirements and scope]
     B --> C[3. Developer procurement]
-    C --> D[4. UX design and build<br>my recorded edits 23-24 June 2024]
+    C --> D[4. UX design and build<br>my edits 23-24 June 2024]
     D --> E[5. Client review]
     E -->|changes| D
     E --> F[6. Acceptance]
@@ -39,7 +39,7 @@ flowchart TB
 
 [Read the case study](docs/case-study.md) · [See how the site is put together](docs/architecture.md)
 
-## 2024 delivery: evidence and limits
+## 2024 delivery
 
 - **Delivery:** about 90 days in summer 2024, from requirements to launch, client acceptance and handover.
 - **My work in the site:** 43 saved Elementor revisions across 9 pages on June 23 and 24, 2024, covering headings, text, images, buttons and spacing.
