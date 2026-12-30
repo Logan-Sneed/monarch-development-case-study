@@ -1,6 +1,6 @@
 # Appendix: more screens
 
-[Back to the case study](case-study.md)
+[Back to the delivery detail](case-study.md)
 
 These screens show the UX/UI design on desktop and phone: navigation, service cards and the land buying criteria.
 

@@ -1,4 +1,4 @@
-# Delivery case study
+# Monarch Development WordPress Implementation: delivery detail
 
 [Back to overview](../README.md)
 

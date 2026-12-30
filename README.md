@@ -1,4 +1,4 @@
-# Delivering a real-estate developer's first website: requirements to handover
+# Monarch Development WordPress Implementation
 
 **Logan Sneed** · Project Manager, Website Development · Summer 2024
 
@@ -60,7 +60,7 @@ flowchart TB
     F --> G[7. Launch and handover, 2024]
 ```
 
-[Read the case study](docs/case-study.md) · [See how the site is put together](docs/architecture.md)
+[Read the implementation detail](docs/case-study.md) · [See how the site is put together](docs/architecture.md)
 
 A contracted developer built the site. I do not have traffic or lead figures.
 
