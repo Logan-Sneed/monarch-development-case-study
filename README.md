@@ -17,7 +17,7 @@ Monarch is a real estate development company in Nashville. It was trying to sell
 | **Developer** | Contracted; built the WordPress site and handled the technical setup |
 | **Outcome** | Launched in 2024, accepted by the client and handed over |
 
-**Skills applied:** Requirements Analysis · Scope Management · Schedule Management · Budget Management · Procurement Management · Vendor Management · Stakeholder Management · UX/UI Design · Information Architecture · Implementation Planning · User Acceptance Testing · Technical Project Delivery · Website Implementation (WordPress) · Elementor
+**Skills applied:** Technical Project Delivery · Requirements Analysis · Scope Management · Schedule Management · Budget Management · Procurement Management · Vendor Management · Stakeholder Management · Implementation Planning · User Acceptance Testing · Information Architecture · UX/UI Design · Website Implementation (WordPress) · Elementor
 
 ![Home page on desktop](docs/images/home-desktop.jpg)
 
@@ -27,7 +27,19 @@ Monarch is a real estate development company in Nashville. It was trying to sell
 
 ### Requirements Analysis and Scope Management
 
-Monarch had four lines of business and nowhere online to explain them. I ran discovery with the client and set the requirements: a page each for building for sale, building for rent, fee building and land development, pages for the company's projects and people, a map, a blog and ways to send an inquiry. That gave the developer a defined site to build. The [requirements table](docs/case-study.md#1-requirements-analysis) sets out each need and how the site met it.
+Monarch had four lines of business and nowhere online to explain them. Monarch brought me in to build its first website from scratch. I ran discovery with the client and set the requirements: a page each for building for sale, building for rent, fee building and land development, pages for the company's projects and people, a map, a blog and ways to send an inquiry. That gave the developer a defined site to build. The [requirements table](docs/case-study.md#1-requirements-analysis) sets out each need and how the site met it.
+
+### Procurement, Vendor and Budget Management
+
+The site needed a WordPress developer. I sourced one outsourced overseas developer, managed their work remotely and controlled the project budget and schedule. The developer handled the build and technical configuration, and I owned requirements, UX, client communication and handover. The [responsibility table](docs/case-study.md#3-procurement-and-vendor-management) shows the split.
+
+### Stakeholder Management
+
+One client sponsor, Seth Martin, made the decisions. The developer reported to me, and I reviewed changes with the client until the site was accepted.
+
+### User Acceptance Testing and Handover
+
+I took the site through user acceptance, launch and handover. This project made Definition of Done and acceptance criteria more concrete in how I manage delivery. The client received a WordPress and Elementor site with a shared header, footer and phone menu, which an editor can maintain using the [maintenance guide](docs/architecture.md#maintenance-guide).
 
 ### Information Architecture and UX/UI Design
 
@@ -37,21 +49,9 @@ I put Contact Us buttons on the service pages so that an interested visitor can 
 
 Inquiries had two routes. The Home, Build for Sale, Contact and Work With Us pages carried the CRM form, and the FAQ page had its own form that required an email address and was set to send an email notification.
 
-### Procurement, Vendor and Budget Management
-
-The site needed a WordPress developer. I sourced one outsourced developer, managed their work and controlled the project budget and schedule. The developer handled the build and technical configuration, and I owned requirements, UX, client communication and handover. The [responsibility table](docs/case-study.md#3-procurement-and-vendor-management) shows the split.
-
-### Stakeholder Management
-
-One client sponsor, Seth Martin, made the decisions. The developer reported to me, and I reviewed changes with the client until the site was accepted.
-
 ### Hands-On Implementation in Elementor
 
 I also edited the site myself. I rewrote headings and body text across nine pages, removed a testimonial section from Build for Rent and simplified About Us by removing seven buttons. I designed the team cards to show each person's name, role and professional profile link.
-
-### User Acceptance Testing and Handover
-
-I took the site through user acceptance, launch and handover. The client received a WordPress and Elementor site with a shared header, footer and phone menu, which an editor can maintain using the [maintenance guide](docs/architecture.md#maintenance-guide).
 
 ## Delivery Lifecycle
 

@@ -78,7 +78,7 @@ The Our Projects page gives buyers and investors the company's work to judge for
 
 ## 3. Procurement and Vendor Management
 
-I sourced one outsourced developer, managed their work and controlled the project budget. Responsibility was split this way:
+I sourced one outsourced overseas developer, managed their work remotely and controlled the project budget. Responsibility was split this way:
 
 | Me | Developer | Client sponsor |
 |---|---|---|
