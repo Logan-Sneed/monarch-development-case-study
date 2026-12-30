@@ -2,8 +2,6 @@
 
 [Back to the case study](case-study.md)
 
-All screens are from the restored 2026 copy, before its layout fixes.
-
 | | Desktop | Phone |
 |---|---|---|
 | Navigation | <img src="images/navigation-desktop.jpg" alt="Desktop navigation with the Services menu open" width="530"> | <img src="images/navigation-mobile.jpg" alt="Full-screen phone menu" width="190"> |

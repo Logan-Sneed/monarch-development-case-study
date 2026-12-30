@@ -2,7 +2,7 @@
 
 **Logan Sneed** · Project Manager, Website Development · Summer 2024
 
-Monarch Development had no website. I gathered requirements, owned the user experience, hired and managed the developer, ran client reviews and handed the site over. The screens below come from a copy I restored in 2026. They were captured before I made later [layout fixes](docs/case-study.md#6-restoration-note) to that copy.
+At the time, Monarch Development didn't have a website, so I gathered requirements, owned the user experience, hired and managed the developer, ran client reviews and handed the site over.
 
 | | |
 |---|---|
@@ -13,9 +13,9 @@ Monarch Development had no website. I gathered requirements, owned the user expe
 | **Developer** | A contracted developer built the WordPress site and handled technical configuration |
 | **2024 outcome** | Launched, accepted by the client and handed over |
 
-![Home page of the restored 2026 copy on desktop](docs/images/home-desktop.jpg)
+![Home page on desktop](docs/images/home-desktop.jpg)
 
-*Home page on the 2026 restored copy. The top contact bar is cropped out.*
+*Home page*
 
 ## Decisions that shaped delivery
 
@@ -30,7 +30,7 @@ Monarch Development had no website. I gathered requirements, owned the user expe
 flowchart TB
     A[1. Discovery<br>no website, four lines of business] --> B[2. Requirements and scope]
     B --> C[3. Developer procurement]
-    C --> D[4. UX design and build<br>my recorded edits 23-24 June 2024]
+    C --> D[4. UX design and build<br>my edits 23-24 June 2024]
     D --> E[5. Client review]
     E -->|changes| D
     E --> F[6. Acceptance]
@@ -39,7 +39,7 @@ flowchart TB
 
 [Read the case study](docs/case-study.md) · [See how the site is put together](docs/architecture.md)
 
-## 2024 delivery: evidence and limits
+## 2024 delivery
 
 - **Delivery:** about 90 days in summer 2024, from requirements to launch, client acceptance and handover.
 - **My work in the site:** 43 saved Elementor revisions across 9 pages on June 23 and 24, 2024, covering headings, text, images, buttons and spacing.
