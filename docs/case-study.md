@@ -1,14 +1,12 @@
-# Delivery case study
+# Monarch Development WordPress Implementation: Delivery Detail
 
 [Back to overview](../README.md)
 
-## 1. Client and need
+Monarch Development is a real estate development company with four lines of business: building for sale, building for rent, fee building and land development. It did not have a website. I was the project manager, and I had about 90 days in summer 2024 to take it from discovery to a site the client accepted. Seth Martin was the client sponsor and made the decisions.
 
-Monarch Development had no website. It needed to explain four lines of business (building for sale, building for rent, fee building and land development), show its work and give prospective clients a clear way to reach the company. One client sponsor, Seth Martin, made the decisions. The project ran about 90 days in summer 2024.
+## 1. Requirements Analysis
 
-## 2. Requirements and sitemap
-
-Requirements summary:
+I started with what the business needed the site to do. The table sets out each need, how the site met it and how to check it.
 
 | Client need | Implementation | Acceptance criterion |
 |---|---|---|
@@ -22,28 +20,16 @@ Requirements summary:
 | Connect related pages | Internal links between services, projects and Contact | Each link opens the matching page |
 | Run the site after handover | Standard WordPress and Elementor | An editor can update page content |
 
-Visitor stories:
+The visitor's side matters as much, because a buyer who cannot find the right service will not make an inquiry.
 
 - As a prospective client, I want to see what Monarch does so that I can pick the service that fits.
 - As a phone visitor, I want one menu that reaches every section.
 - As an interested buyer or investor, I want to send an inquiry so that the company can follow up.
 - As a visitor, I want to see the company's work and people so that I can judge who I am dealing with.
 
-### What two of these look like
+## 2. Information Architecture and UX/UI Design
 
-**Work across devices:** the Fee Building page on desktop and phone.
-
-| Desktop | Phone |
-|---|---|
-| <img src="images/service-page-desktop.jpg" alt="Fee Building page on desktop" width="530"> | <img src="images/service-page-mobile.jpg" alt="Fee Building page on a phone" width="190"> |
-
-**Show work:** the Our Projects page.
-
-![Projects page on desktop](images/projects-desktop.jpg)
-
-### Sitemap and contact path
-
-Main menu:
+I organized the site around how Monarch does business. The four services sit together under one menu, so a visitor picks a line of business first. Supporting pages sit under Resources.
 
 ```mermaid
 flowchart LR
@@ -53,8 +39,6 @@ flowchart LR
     M --> R[Resources]
     M --> C[Contact]
 ```
-
-Under Services and Resources:
 
 ```mermaid
 flowchart LR
@@ -72,28 +56,29 @@ flowchart LR
     R --> R4[Work With Us]
 ```
 
-Inquiry paths:
+### Designing for the Inquiry
 
-```mermaid
-flowchart LR
-    H[Home] --> F[CRM form]
-    S[Build for Sale] --> F
-    C[Contact] --> F
-    W[Work With Us] --> F
-    Q[FAQs] --> E[FAQ form]
-```
-
-Contact Us buttons on the service pages lead to the Contact page.
-
-Outside the main menu, the site also published Privacy, Terms, Land Grading, Past Work, Investors, Contractors, Our Process, Review and an older Home Page.
+Contact is in the main menu, and the service pages have their own Contact Us buttons, so a buyer can act from the page that interested them.
 
 ![A Contact Us button on a service page, above the Contact page it leads to](images/contact-path-desktop.jpg)
 
 *Above: the Contact Us button on a service page. Below: the Contact page it opens.*
 
-## 3. Hiring and managing the developer
+### Designing for Phones
 
-I sourced and managed one outsourced developer and controlled the project budget.
+Service pages rearrange into a single column on a phone, with the navigation behind one menu button.
+
+| Desktop | Phone |
+|---|---|
+| <img src="images/service-page-desktop.jpg" alt="Fee Building page on desktop" width="530"> | <img src="images/service-page-mobile.jpg" alt="Fee Building page on a phone" width="190"> |
+
+The Our Projects page gives buyers and investors the company's work to judge for themselves.
+
+![Projects page on desktop](images/projects-desktop.jpg)
+
+## 3. Procurement and Vendor Management
+
+I sourced one outsourced overseas developer, managed their work remotely and controlled the project budget. Responsibility was split this way:
 
 | Me | Developer | Client sponsor |
 |---|---|---|
@@ -102,17 +87,15 @@ I sourced and managed one outsourced developer and controlled the project budget
 | Elementor content and layout edits | | Acceptance |
 | Developer management, budget, schedule, handover | | |
 
-I did not write the site's code.
+## 4. Stakeholder Management and Implementation
 
-## 4. Feedback and change
+The developer reported to me. I reviewed changes with the client and carried their feedback back into the build until they accepted the site.
 
-The developer reported to me, and I reviewed changes with the client until the site was accepted.
+I also made changes myself in Elementor. I rewrote headings and body text across nine pages, removed a testimonial section from Build for Rent and simplified About Us by removing seven buttons.
 
-I also edited content directly. My 43 revisions on 23 and 24 June 2024 rewrote headings and body text across 9 pages, removed a testimonial section from Build for Rent and removed seven buttons from About Us.
+## 5. User Acceptance Testing, Launch and Handover
 
-## 5. Acceptance, launch and handover
-
-Acceptance summary:
+Acceptance came down to these points:
 
 - The agreed pages are built and reachable from the navigation.
 - Layouts follow the UX design on desktop and phone.
@@ -120,13 +103,13 @@ Acceptance summary:
 - Client feedback is addressed.
 - The client accepts the site and receives the handover.
 
-An example acceptance check for the four services: open each from its menu item and from its home-page card, then compare the page titles. A link can work and still take a prospective client to the wrong service.
+For the four services, a useful check is to open each one from the menu and from its home-page card, then compare the page titles. A link can work and still send a buyer to the wrong service.
 
-The client accepted the site, and it launched in 2024. A later search-optimization phase was not part of this delivery.
+The client accepted the site, it launched in 2024, and I handed it over.
 
-### Inquiry capture
+### Inquiry Routing
 
-The main lead forms were embedded ClickDimensions CRM forms. The FAQ page had its own Elementor form, with a required email address, set to send an email notification.
+The website only helps sell if an inquiry reaches the company. The main lead forms were ClickDimensions CRM forms embedded in the pages. The FAQ page had its own Elementor form, which required an email address and was set to send an email notification.
 
 ![FAQ inquiry form with name and email fields](images/inquiry-form-desktop.jpg)
 
