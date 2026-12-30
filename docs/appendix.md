@@ -12,6 +12,6 @@ These screens show the UX/UI design on desktop and phone: navigation, service ca
 
 ## Team cards
 
-I designed the team cards on the About Us page to show each person's name, role and professional profile link. Two of the eight profiles used portraits, and the other six used silhouettes.
+I designed the team cards on the About Us page to show each person's name, role and professional profile link.
 
 ![Two team cards on the About Us page](images/team-cards-desktop.jpg)

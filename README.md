@@ -25,7 +25,7 @@ Monarch is a real-estate development company in Nashville. It was trying to sell
 
 ### Requirements analysis and scope management
 
-I ran discovery with the client and turned a business problem into requirements the developer could build against: explain four lines of business, show the company's work and people, and give a buyer or investor a way to make contact. The scope was the website. A later search-optimization phase was not part of this delivery. The [requirements table](docs/case-study.md#1-requirements-analysis) sets out each need and how the site met it.
+I ran discovery with the client and turned a business problem into requirements the developer could build against: explain four lines of business, show the company's work and people, and give a buyer or investor a way to make contact. The [requirements table](docs/case-study.md#1-requirements-analysis) sets out each need and how the site met it.
 
 ### Information architecture and UX/UI design
 
@@ -41,7 +41,7 @@ I worked with one client sponsor who made the decisions. I brought changes to th
 
 ### Hands-on implementation in Elementor
 
-I did not leave every change to the developer. On June 23 and 24, 2024, I saved 43 Elementor revisions across 9 pages, changing headings, text, images, buttons and spacing.
+I also edited the site myself in Elementor, refining headings, text, images, buttons and spacing across nine pages.
 
 ### User acceptance testing and handover
 
@@ -53,7 +53,7 @@ I took the site through user acceptance, launch and handover. It runs on standar
 flowchart TB
     A[1. Discovery<br>no website, four lines of business] --> B[2. Requirements and scope]
     B --> C[3. Developer procurement]
-    C --> D[4. UX design and build<br>my edits 23-24 June 2024]
+    C --> D[4. UX design and build]
     D --> E[5. Client review]
     E -->|changes| D
     E --> F[6. Acceptance]
@@ -61,8 +61,6 @@ flowchart TB
 ```
 
 [Read the implementation detail](docs/case-study.md) · [See how the site is put together](docs/architecture.md)
-
-A contracted developer built the site. I do not have traffic or lead figures.
 
 ---
 

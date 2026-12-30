@@ -56,8 +56,6 @@ flowchart LR
     R --> R4[Work With Us]
 ```
 
-A few more pages were published outside the main menu: Privacy, Terms, Land Grading, Past Work, Investors, Contractors, Our Process, Review and an older Home Page.
-
 ### Designing for the inquiry
 
 Contact is in the main menu, and the service pages have their own Contact Us buttons, so a buyer can act from the page that interested them.
@@ -89,13 +87,11 @@ I sourced one outsourced developer, managed their work and controlled the projec
 | Elementor content and layout edits | | Acceptance |
 | Developer management, budget, schedule, handover | | |
 
-I did not write the site's code.
-
 ## 4. Stakeholder management and implementation
 
 The developer reported to me. I reviewed changes with the client and carried their feedback back into the build until they accepted the site.
 
-I also made changes myself. My 43 Elementor revisions on 23 and 24 June 2024 rewrote headings and body text across 9 pages, removed a testimonial section from Build for Rent and removed seven buttons from About Us.
+I also made changes myself in Elementor. I rewrote headings and body text across nine pages, removed a testimonial section from Build for Rent and simplified About Us by removing seven buttons.
 
 ## 5. User acceptance testing, launch and handover
 
