@@ -1,10 +1,10 @@
-# Monarch Development WordPress Implementation: delivery detail
+# Monarch Development WordPress Implementation: Delivery Detail
 
 [Back to overview](../README.md)
 
-Monarch Development is a real-estate development company with four lines of business: building for sale, building for rent, fee building and land development. It did not have a website. I was the project manager, and I had about 90 days in summer 2024 to take it from discovery to a site the client accepted. Seth Martin was the client sponsor and made the decisions.
+Monarch Development is a real estate development company with four lines of business: building for sale, building for rent, fee building and land development. It did not have a website. I was the project manager, and I had about 90 days in summer 2024 to take it from discovery to a site the client accepted. Seth Martin was the client sponsor and made the decisions.
 
-## 1. Requirements analysis
+## 1. Requirements Analysis
 
 I started with what the business needed the site to do. The table sets out each need, how the site met it and how to check it.
 
@@ -27,7 +27,7 @@ The visitor's side matters as much, because a buyer who cannot find the right se
 - As an interested buyer or investor, I want to send an inquiry so that the company can follow up.
 - As a visitor, I want to see the company's work and people so that I can judge who I am dealing with.
 
-## 2. Information architecture and UX/UI design
+## 2. Information Architecture and UX/UI Design
 
 I organized the site around how Monarch does business. The four services sit together under one menu, so a visitor picks a line of business first. Supporting pages sit under Resources.
 
@@ -56,7 +56,7 @@ flowchart LR
     R --> R4[Work With Us]
 ```
 
-### Designing for the inquiry
+### Designing for the Inquiry
 
 Contact is in the main menu, and the service pages have their own Contact Us buttons, so a buyer can act from the page that interested them.
 
@@ -64,7 +64,7 @@ Contact is in the main menu, and the service pages have their own Contact Us but
 
 *Above: the Contact Us button on a service page. Below: the Contact page it opens.*
 
-### Designing for phones
+### Designing for Phones
 
 Service pages rearrange into a single column on a phone, with the navigation behind one menu button.
 
@@ -76,7 +76,7 @@ The Our Projects page gives buyers and investors the company's work to judge for
 
 ![Projects page on desktop](images/projects-desktop.jpg)
 
-## 3. Procurement and vendor management
+## 3. Procurement and Vendor Management
 
 I sourced one outsourced developer, managed their work and controlled the project budget. Responsibility was split this way:
 
@@ -87,13 +87,13 @@ I sourced one outsourced developer, managed their work and controlled the projec
 | Elementor content and layout edits | | Acceptance |
 | Developer management, budget, schedule, handover | | |
 
-## 4. Stakeholder management and implementation
+## 4. Stakeholder Management and Implementation
 
 The developer reported to me. I reviewed changes with the client and carried their feedback back into the build until they accepted the site.
 
 I also made changes myself in Elementor. I rewrote headings and body text across nine pages, removed a testimonial section from Build for Rent and simplified About Us by removing seven buttons.
 
-## 5. User acceptance testing, launch and handover
+## 5. User Acceptance Testing, Launch and Handover
 
 Acceptance came down to these points:
 
@@ -107,7 +107,7 @@ For the four services, a useful check is to open each one from the menu and from
 
 The client accepted the site, it launched in 2024, and I handed it over.
 
-### Inquiry routing
+### Inquiry Routing
 
 The website only helps sell if an inquiry reaches the company. The main lead forms were ClickDimensions CRM forms embedded in the pages. The FAQ page had its own Elementor form, which required an email address and was set to send an email notification.
 

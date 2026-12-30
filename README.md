@@ -1,14 +1,16 @@
 # Monarch Development WordPress Implementation
 
+**Implementing a Real Estate Developer's First Website in WordPress: Requirements to Handover**
+
 **Logan Sneed** · Project Manager, Website Development · Summer 2024
 
-I delivered Monarch Development's first website as its project manager, from requirements discovery through client acceptance and handover, in about 90 days.
+As project manager, I led the implementation of Monarch Development's first website in WordPress, from requirements discovery through client acceptance and handover, in about 90 days.
 
-Monarch is a real-estate development company in Nashville. It was trying to sell homes without a website, so buyers and investors had no place online to see its work or make an inquiry. I turned that problem into requirements and a user experience, procured and managed the developer, and took the client through acceptance.
+Monarch is a real estate development company in Nashville. It was trying to sell homes without a website, so buyers and investors had no place online to see its work or make an inquiry. I turned that problem into requirements and a user experience, procured and managed the developer, and took the client through acceptance.
 
 | | |
 |---|---|
-| **Client** | [Monarch Development](https://www.linkedin.com/company/monarch-development/about/), real-estate development and construction, Nashville, Tennessee |
+| **Client** | [Monarch Development](https://www.linkedin.com/company/monarch-development/about/), real estate development and construction, Nashville, Tennessee |
 | **Project sponsor** | [Seth Martin](https://www.linkedin.com/in/seth-martin-865843318) |
 | **Business problem** | A development company was trying to sell homes without a website |
 | **My role** | Project manager for the full delivery, from discovery to handover |
@@ -21,33 +23,33 @@ Monarch is a real-estate development company in Nashville. It was trying to sell
 
 *Home page*
 
-## What I did
+## What I Did
 
-### Requirements analysis and scope management
+### Requirements Analysis and Scope Management
 
 I ran discovery with the client and turned a business problem into requirements the developer could build against: explain four lines of business, show the company's work and people, and give a buyer or investor a way to make contact. The [requirements table](docs/case-study.md#1-requirements-analysis) sets out each need and how the site met it.
 
-### Information architecture and UX/UI design
+### Information Architecture and UX/UI Design
 
 I owned the user experience. I organized the site around the four lines of business, grouped the remaining pages under Resources and kept Contact one step away, so an interested buyer can make an inquiry without hunting for it.
 
-### Procurement, vendor and budget management
+### Procurement, Vendor and Budget Management
 
 I sourced one outsourced developer, managed their work against the requirements, and controlled the project budget and schedule. The developer wrote and configured the site. I remained accountable for what was delivered to the client.
 
-### Stakeholder management
+### Stakeholder Management
 
 I worked with one client sponsor who made the decisions. I brought changes to the client for review and carried their feedback back to the developer until the site was accepted.
 
-### Hands-on implementation in Elementor
+### Hands-On Implementation in Elementor
 
 I also edited the site myself in Elementor, refining headings, text, images, buttons and spacing across nine pages.
 
-### User acceptance testing and handover
+### User Acceptance Testing and Handover
 
 I took the site through user acceptance, launch and handover. It runs on standard WordPress and Elementor, so an editor can maintain it without rebuilding it.
 
-## Delivery lifecycle
+## Delivery Lifecycle
 
 ```mermaid
 flowchart TB

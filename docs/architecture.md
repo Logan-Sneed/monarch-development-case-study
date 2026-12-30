@@ -1,4 +1,4 @@
-# How the site is put together
+# How the Site Is Put Together
 
 [Back to overview](../README.md)
 
@@ -16,7 +16,7 @@ A handover is only useful if the client can maintain what they receive. This pag
 | ClickDimensions | Vendor-hosted lead form |
 | Google My Maps | Map on the Contact page |
 
-## Inquiry routing
+## Inquiry Routing
 
 The site had two kinds of inquiry form. Because they work differently, test each one separately.
 
@@ -25,7 +25,7 @@ The site had two kinds of inquiry form. Because they work differently, test each
 | Lead form on the home, Build for Sale, Contact and Work With Us pages | Embedded ClickDimensions form, hosted by the CRM vendor |
 | Inquiry form on the FAQ page (email required) | Elementor form, set to send an email notification |
 
-## Maintenance guide
+## Maintenance Guide
 
 The table shows where to make common changes and what to check afterward.
 

@@ -1,4 +1,4 @@
-# Appendix: more screens
+# Appendix: More Screens
 
 [Back to the delivery detail](case-study.md)
 
@@ -10,7 +10,7 @@ These screens show the UX/UI design on desktop and phone: navigation, service ca
 | Service cards | <img src="images/service-cards-desktop.jpg" alt="Four service cards side by side" width="530"> | <img src="images/service-cards-mobile.jpg" alt="Service cards stacked" width="190"> |
 | Land buying criteria | <img src="images/criteria-boxes-desktop.jpg" alt="Five criteria in a row" width="530"> | <img src="images/criteria-boxes-mobile.jpg" alt="The same criteria in one column" width="190"> |
 
-## Team cards
+## Team Cards
 
 I designed the team cards on the About Us page to show each person's name, role and professional profile link.
 
