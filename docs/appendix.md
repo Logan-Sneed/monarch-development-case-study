@@ -2,6 +2,8 @@
 
 [Back to the case study](case-study.md)
 
+These screens show the navigation, the service cards and the land buying criteria on desktop and phone.
+
 | | Desktop | Phone |
 |---|---|---|
 | Navigation | <img src="images/navigation-desktop.jpg" alt="Desktop navigation with the Services menu open" width="530"> | <img src="images/navigation-mobile.jpg" alt="Full-screen phone menu" width="190"> |
@@ -10,6 +12,6 @@
 
 ## Team cards
 
-I designed the team cards to show a name, role and professional profile link. Two of the eight profiles used portraits. The other six used silhouettes.
+I designed the team cards on the About Us page to show each person's name, role and professional profile link. Two of the eight profiles used portraits, and the other six used silhouettes.
 
 ![Two team cards on the About Us page](images/team-cards-desktop.jpg)

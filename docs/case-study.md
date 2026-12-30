@@ -4,11 +4,13 @@
 
 ## 1. Client and need
 
-Monarch Development had no website. It needed to explain four lines of business (building for sale, building for rent, fee building and land development), show its work and give prospective clients a clear way to reach the company. One client sponsor, Seth Martin, made the decisions. The project ran about 90 days in summer 2024.
+Monarch Development is a real-estate development company with four lines of business: building for sale, building for rent, fee building and land development. It didn't have a website. The new site needed to explain those services, show the company's work and give buyers and investors a clear way to get in touch.
+
+Seth Martin was the client sponsor and made the decisions. I ran the project from discovery to handover in about 90 days in summer 2024.
 
 ## 2. Requirements and sitemap
 
-Requirements summary:
+The table shows what the client needed, how the site met each need and how to check it.
 
 | Client need | Implementation | Acceptance criterion |
 |---|---|---|
@@ -22,28 +24,28 @@ Requirements summary:
 | Connect related pages | Internal links between services, projects and Contact | Each link opens the matching page |
 | Run the site after handover | Standard WordPress and Elementor | An editor can update page content |
 
-Visitor stories:
+The site also had to work for the people visiting it:
 
 - As a prospective client, I want to see what Monarch does so that I can pick the service that fits.
 - As a phone visitor, I want one menu that reaches every section.
 - As an interested buyer or investor, I want to send an inquiry so that the company can follow up.
 - As a visitor, I want to see the company's work and people so that I can judge who I am dealing with.
 
-### What two of these look like
+### Examples from the site
 
-**Work across devices:** the Fee Building page on desktop and phone.
+The Fee Building page shows how a service page rearranges itself for a phone.
 
 | Desktop | Phone |
 |---|---|
 | <img src="images/service-page-desktop.jpg" alt="Fee Building page on desktop" width="530"> | <img src="images/service-page-mobile.jpg" alt="Fee Building page on a phone" width="190"> |
 
-**Show work:** the Our Projects page.
+The Our Projects page is where visitors see the company's work.
 
 ![Projects page on desktop](images/projects-desktop.jpg)
 
 ### Sitemap and contact path
 
-Main menu:
+The main menu has five items.
 
 ```mermaid
 flowchart LR
@@ -54,7 +56,7 @@ flowchart LR
     M --> C[Contact]
 ```
 
-Under Services and Resources:
+Services and Resources group the other main pages.
 
 ```mermaid
 flowchart LR
@@ -72,7 +74,7 @@ flowchart LR
     R --> R4[Work With Us]
 ```
 
-Inquiry paths:
+Visitors could send an inquiry from these pages.
 
 ```mermaid
 flowchart LR
@@ -83,9 +85,9 @@ flowchart LR
     Q[FAQs] --> E[FAQ form]
 ```
 
-Contact Us buttons on the service pages lead to the Contact page.
+The service pages also have Contact Us buttons that lead to the Contact page.
 
-Outside the main menu, the site also published Privacy, Terms, Land Grading, Past Work, Investors, Contractors, Our Process, Review and an older Home Page.
+A few more pages were published outside the main menu: Privacy, Terms, Land Grading, Past Work, Investors, Contractors, Our Process, Review and an older Home Page.
 
 ![A Contact Us button on a service page, above the Contact page it leads to](images/contact-path-desktop.jpg)
 
@@ -93,7 +95,7 @@ Outside the main menu, the site also published Privacy, Terms, Land Grading, Pas
 
 ## 3. Hiring and managing the developer
 
-I sourced and managed one outsourced developer and controlled the project budget.
+I sourced one outsourced developer, managed their work and controlled the project budget. The table shows who did what.
 
 | Me | Developer | Client sponsor |
 |---|---|---|
@@ -106,13 +108,13 @@ I did not write the site's code.
 
 ## 4. Feedback and change
 
-The developer reported to me, and I reviewed changes with the client until the site was accepted.
+The developer reported to me. I reviewed changes with the client until they accepted the site.
 
-I also edited content directly. My 43 revisions on 23 and 24 June 2024 rewrote headings and body text across 9 pages, removed a testimonial section from Build for Rent and removed seven buttons from About Us.
+I also edited content myself. My 43 revisions on 23 and 24 June 2024 rewrote headings and body text across 9 pages, removed a testimonial section from Build for Rent and removed seven buttons from About Us.
 
 ## 5. Acceptance, launch and handover
 
-Acceptance summary:
+Acceptance came down to these points:
 
 - The agreed pages are built and reachable from the navigation.
 - Layouts follow the UX design on desktop and phone.
@@ -120,13 +122,13 @@ Acceptance summary:
 - Client feedback is addressed.
 - The client accepts the site and receives the handover.
 
-An example acceptance check for the four services: open each from its menu item and from its home-page card, then compare the page titles. A link can work and still take a prospective client to the wrong service.
+A useful acceptance check for the four services is to open each one from the menu and from its home-page card, then compare the page titles. A link can work and still take a prospective client to the wrong service.
 
 The client accepted the site, and it launched in 2024. A later search-optimization phase was not part of this delivery.
 
 ### Inquiry capture
 
-The main lead forms were embedded ClickDimensions CRM forms. The FAQ page had its own Elementor form, with a required email address, set to send an email notification.
+The main lead forms were ClickDimensions CRM forms embedded in the pages. The FAQ page had its own Elementor form, which required an email address and was set to send an email notification.
 
 ![FAQ inquiry form with name and email fields](images/inquiry-form-desktop.jpg)
 

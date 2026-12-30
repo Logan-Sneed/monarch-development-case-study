@@ -2,7 +2,7 @@
 
 [Back to overview](../README.md)
 
-How the 2024 site was set up, for whoever maintains it.
+This page explains how the 2024 site was set up, so that whoever maintains it knows where to make changes.
 
 ## Components
 
@@ -18,14 +18,16 @@ How the 2024 site was set up, for whoever maintains it.
 
 ## Inquiry routing
 
+The site had two kinds of inquiry form. Because they work differently, test each one separately.
+
 | Form | Where it goes |
 |---|---|
 | Lead form on the home, Build for Sale, Contact and Work With Us pages | Embedded ClickDimensions form, hosted by the CRM vendor |
 | Inquiry form on the FAQ page (email required) | Elementor form, set to send an email notification |
 
-Test the two routes separately.
-
 ## Maintenance guide
+
+The table shows where to make common changes and what to check afterward.
 
 | Change | Where to edit | What to check |
 |---|---|---|
