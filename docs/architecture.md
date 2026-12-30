@@ -2,7 +2,7 @@
 
 [Back to overview](../README.md)
 
-This page describes the 2024 configuration as read from the site's data in 2026. It is here for whoever maintains the site.
+How the 2024 site was set up, for whoever maintains it.
 
 ## Components
 
@@ -23,7 +23,7 @@ This page describes the 2024 configuration as read from the site's data in 2026.
 | Lead form on the home, Build for Sale, Contact and Work With Us pages | Embedded ClickDimensions form, hosted by the CRM vendor |
 | Inquiry form on the FAQ page (email required) | Elementor form, set to send an email notification |
 
-The two routes need separate acceptance checks. Neither delivery path was tested in the 2026 restoration.
+Test the two routes separately. Neither was tested on the restored copy.
 
 ## Maintenance guide
 

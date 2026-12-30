@@ -2,15 +2,15 @@
 
 [Back to overview](../README.md)
 
-Sections 1 to 5 describe the 2024 engagement. Section 6 describes the 2026 restoration. Screenshots in every section come from the restored copy, captured before the 2026 layout fixes.
+Sections 1 to 5 cover the 2024 project, and section 6 covers the 2026 restoration. Screenshots come from the restored copy, before its layout fixes.
 
 ## 1. Client and need
 
-Monarch Development had no website. It needed to explain four lines of business (building for sale, building for rent, fee building and land development), show its work and give prospective clients a clear way to reach the company. One client sponsor, Seth Martin, made the decisions. The engagement ran about 90 days in summer 2024. The site's WordPress revision history covers a wider span, April to September 2024, and is not a measure of the delivery period.
+Monarch Development had no website. It needed to explain four lines of business (building for sale, building for rent, fee building and land development), show its work and give prospective clients a clear way to reach the company. One client sponsor, Seth Martin, made the decisions. The project ran about 90 days in summer 2024.
 
 ## 2. Requirements and sitemap
 
-*This table was reconstructed afterward. It was not a signed 2024 document.*
+*I wrote this table and the visitor stories after the project.*
 
 | Client need | Implementation | Acceptance criterion |
 |---|---|---|
@@ -33,7 +33,7 @@ The visitor stories behind the table:
 
 ### What two of these look like
 
-*Both captured in 2026 on the restored copy, before the 2026 layout fixes.*
+*From the restored 2026 copy.*
 
 **Work across devices:** the Fee Building page on desktop and phone.
 
@@ -108,17 +108,17 @@ I sourced and managed one outsourced developer and controlled the project budget
 | Elementor content and layout edits | | Acceptance |
 | Developer management, budget, schedule, handover | | |
 
-I did not write the site's code. The 2024 handoff messages between me and the developer are not reproduced here.
+I did not write the site's code.
 
 ## 4. Feedback and change
 
-The developer reported to me on the work, and I reviewed changes with the client until the site was accepted. That is my own account. I have no dated change log or review notes to show, so the number of review rounds and the specific feedback are not listed here.
+The developer reported to me, and I reviewed changes with the client until the site was accepted.
 
-The WordPress records do show content changing. My 43 revisions on 23 and 24 June 2024 rewrote headings and body text across 9 pages, removed a testimonial section from Build for Rent and removed seven buttons from About Us. The records do not say which of these came from client feedback.
+I also edited content directly. My 43 revisions on 23 and 24 June 2024 rewrote headings and body text across 9 pages, removed a testimonial section from Build for Rent and removed seven buttons from About Us.
 
 ## 5. Acceptance, launch and handover
 
-The definition of done (reconstructed):
+Definition of done (written after the project):
 
 - The agreed pages are built and reachable from the navigation.
 - Layouts follow the UX design on desktop and phone.
@@ -126,9 +126,9 @@ The definition of done (reconstructed):
 - Client feedback is addressed.
 - The client accepts the site and receives the handover.
 
-One reconstructed acceptance check for the four services: open each from its menu item and from its home-page card, then compare the page titles. A link can work and still take a prospective client to the wrong service.
+An example acceptance check for the four services: open each from its menu item and from its home-page card, then compare the page titles. A link can work and still take a prospective client to the wrong service.
 
-The client accepted the site, and it launched in 2024. This is my first-hand account. A written client sign-off is not reproduced here. A later search-optimization phase was not part of this delivery.
+The client accepted the site, and it launched in 2024. A later search-optimization phase was not part of this delivery.
 
 ### Inquiry capture
 
@@ -136,11 +136,11 @@ The main lead forms were embedded ClickDimensions CRM forms. The FAQ page had it
 
 ![FAQ inquiry form with name and email fields](images/inquiry-form-desktop.jpg)
 
-*The FAQ form on the restored 2026 copy. The CRM forms are replaced by stand-in cards in that copy and are not shown. CRM and email delivery were not tested.*
+*The FAQ form on the restored 2026 copy. The CRM forms are not shown because the copy uses stand-in cards.*
 
 ## 6. Restoration note
 
-In 2026 I restored a sanitized copy of the site from backups and ran it locally. It is not the 2024 site as launched.
+In 2026 I restored a copy of the site from backups and ran it locally. It differs from the site as launched in 2024.
 
 **Changes made to the restored copy**
 
@@ -151,7 +151,7 @@ In 2026 I restored a sanitized copy of the site from backups and ran it locally.
 
 **Layout fixes made in 2026**
 
-The restored copy scrolled sideways on 7 of 23 URLs at 390 px, 10 at 820 px and 7 at 1024 px. I did not establish how much of this the 2024 site shared. I fixed it with added CSS:
+The restored copy scrolled sideways on 7 of 23 URLs at 390 px, 10 at 820 px and 7 at 1024 px. The 2024 site may not have had the same problem. I fixed it with added CSS:
 
 | Where | Fix |
 |---|---|
@@ -170,12 +170,12 @@ The restored copy scrolled sideways on 7 of 23 URLs at 390 px, 10 at 820 px and 
 | 1024 px | 23 of 23 |
 | 1440 px | 23 of 23 |
 
-That pass of 92 loads also found no broken images and no console or page errors. One small CSS adjustment followed it. Only sideways scrolling was rechecked after that, at 390, 820 and 1024 px.
+The same 92 loads showed no broken images or errors. After one later CSS adjustment, only sideways scrolling was rechecked, at 390, 820 and 1024 px.
 
 On desktop and phone, the FAQ form rejected an empty entry and an invalid email address, and accepted a fictitious valid entry with outgoing mail suppressed.
 
 Contrast, keyboard and screen-reader use were not tested. Most images had no alt text.
 
-**Screenshots** were captured on 25 and 26 December 2026, before the layout fixes above, so they do not show them. The top contact bar and footer are cropped out, and the stand-in inquiry card is hidden.
+**Screenshots** date from 25 and 26 December 2026, before these fixes. They leave out the top contact bar, footer and stand-in inquiry card.
 
 [More screens](appendix.md) · [Back to overview](../README.md)
