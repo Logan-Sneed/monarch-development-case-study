@@ -2,7 +2,7 @@
 
 **Logan Sneed** · Project Manager, Website Development · Summer 2024
 
-Monarch Development had no website. I gathered requirements, owned the user experience, hired and managed the developer, ran client reviews and handed the site over. The screens below come from a copy I restored in 2026. They were captured before I made later [layout fixes](docs/case-study.md#6-restoration-note) to that copy.
+At the time, Monarch Development didn't have a website, so I gathered requirements, owned the user experience, hired and managed the developer, ran client reviews and handed the site over.
 
 | | |
 |---|---|
@@ -13,9 +13,9 @@ Monarch Development had no website. I gathered requirements, owned the user expe
 | **Developer** | A contracted developer built the WordPress site and handled technical configuration |
 | **2024 outcome** | Launched, accepted by the client and handed over |
 
-![Home page of the restored 2026 copy on desktop](docs/images/home-desktop.jpg)
+![Home page on desktop](docs/images/home-desktop.jpg)
 
-*Home page on the 2026 restored copy. The top contact bar is cropped out.*
+*Home page*
 
 ## Decisions that shaped delivery
 

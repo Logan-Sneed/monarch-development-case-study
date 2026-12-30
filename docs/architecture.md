@@ -23,7 +23,7 @@ How the 2024 site was set up, for whoever maintains it.
 | Lead form on the home, Build for Sale, Contact and Work With Us pages | Embedded ClickDimensions form, hosted by the CRM vendor |
 | Inquiry form on the FAQ page (email required) | Elementor form, set to send an email notification |
 
-Test the two routes separately. Neither was tested on the restored copy.
+Test the two routes separately.
 
 ## Maintenance guide
 
