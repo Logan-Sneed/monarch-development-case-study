@@ -2,7 +2,7 @@
 
 [Back to the case study](case-study.md)
 
-All screens come from the copy restored in 2026, captured before the 2026 layout fixes.
+All screens are from the restored 2026 copy, before its layout fixes.
 
 | | Desktop | Phone |
 |---|---|---|

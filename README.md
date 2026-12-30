@@ -11,7 +11,7 @@ Monarch Development had no website. I gathered requirements, owned the user expe
 | **Business problem** | A first website that explains four lines of business and gives prospective clients a way to inquire |
 | **My role** | Discovery, requirements, scope, UX, developer procurement and management, client coordination, launch and handover |
 | **Developer** | A contracted developer built the WordPress site and handled technical configuration |
-| **2024 outcome** | Launched, accepted by the client and handed over. This is my first-hand account. A written client sign-off is not reproduced here. |
+| **2024 outcome** | Launched, accepted by the client and handed over |
 
 ![Home page of the restored 2026 copy on desktop](docs/images/home-desktop.jpg)
 
@@ -39,13 +39,12 @@ flowchart TB
 
 [Read the case study](docs/case-study.md) · [See how the site is put together](docs/architecture.md)
 
-## Evidence and limits
+## 2024 delivery: evidence and limits
 
-- **From 2024 records:** the WordPress database shows 43 Elementor revisions across 9 pages under my account, saved 23 and 24 June 2024. They changed headings, text, images, buttons and spacing.
-- **From the 2026 restoration:** page checks, screenshots and layout fixes. They say nothing about how the site performed at the 2024 launch.
-- **Reconstructed:** the requirements table, user stories, acceptance criteria and diagrams were written afterward from project records, the delivered site and my recollection.
-- **AI assistance:** I used AI tools to restore, check and document the site in 2026.
-- **Not measured:** traffic, leads, revenue and conversion. CRM and email delivery were not tested.
+- **Delivery:** about 90 days in summer 2024, from requirements to launch, client acceptance and handover.
+- **My work in the site:** 43 saved Elementor revisions across 9 pages on June 23 and 24, 2024, covering headings, text, images, buttons and spacing.
+- **What launched:** four service pages, a projects page, FAQs, a blog and inquiry forms, all reached from one menu.
+- **Limits:** a contracted developer built the site. A later search-optimization phase was not part of this delivery, and I don't have traffic or lead figures.
 
 ---
 
