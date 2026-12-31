@@ -1,16 +1,14 @@
-# Delivery case study
+# Monarch Development WordPress Implementation: Delivery Detail
 
 [Back to overview](../README.md)
 
-## 1. Client and need
+Monarch Development operates across four lines of business: building for sale, building for rent, fee building and land development. I managed the WordPress implementation over approximately 90 days in summer 2024. Seth Martin served as the project sponsor.
 
-Monarch Development had no website. It needed to explain four lines of business (building for sale, building for rent, fee building and land development), show its work and give prospective clients a clear way to reach the company. One client sponsor, Seth Martin, made the decisions. The project ran about 90 days in summer 2024.
+## 1. Requirements Analysis
 
-## 2. Requirements and sitemap
+I conducted stakeholder discovery and translated Monarch's business objectives into functional requirements, user stories and acceptance criteria. The table below connects each business requirement to its implementation and acceptance criteria.
 
-Requirements summary:
-
-| Client need | Implementation | Acceptance criterion |
+| Client need | Implementation | Acceptance check |
 |---|---|---|
 | Explain the four services | A home-page card and a page for each service | Each service is reachable from its card and the menu |
 | Find information easily | Menu grouped into Services and Resources | Every section is reachable on desktop and phone |
@@ -22,28 +20,16 @@ Requirements summary:
 | Connect related pages | Internal links between services, projects and Contact | Each link opens the matching page |
 | Run the site after handover | Standard WordPress and Elementor | An editor can update page content |
 
-Visitor stories:
+I designed the customer journey to simplify service discovery, improve navigation and support lead generation.
 
 - As a prospective client, I want to see what Monarch does so that I can pick the service that fits.
 - As a phone visitor, I want one menu that reaches every section.
 - As an interested buyer or investor, I want to send an inquiry so that the company can follow up.
 - As a visitor, I want to see the company's work and people so that I can judge who I am dealing with.
 
-### What two of these look like
+## 2. Information Architecture and UX/UI Design
 
-**Work across devices:** the Fee Building page on desktop and phone.
-
-| Desktop | Phone |
-|---|---|
-| <img src="images/service-page-desktop.jpg" alt="Fee Building page on desktop" width="530"> | <img src="images/service-page-mobile.jpg" alt="Fee Building page on a phone" width="190"> |
-
-**Show work:** the Our Projects page.
-
-![Projects page on desktop](images/projects-desktop.jpg)
-
-### Sitemap and contact path
-
-Main menu:
+I organized the site around how Monarch does business. The four services sit together under one menu, so a visitor picks a line of business first. Supporting pages sit under Resources.
 
 ```mermaid
 flowchart LR
@@ -53,8 +39,6 @@ flowchart LR
     M --> R[Resources]
     M --> C[Contact]
 ```
-
-Under Services and Resources:
 
 ```mermaid
 flowchart LR
@@ -72,47 +56,46 @@ flowchart LR
     R --> R4[Work With Us]
 ```
 
-Inquiry paths:
+### Customer Journey & Lead Generation
 
-```mermaid
-flowchart LR
-    H[Home] --> F[CRM form]
-    S[Build for Sale] --> F
-    C[Contact] --> F
-    W[Work With Us] --> F
-    Q[FAQs] --> E[FAQ form]
-```
-
-Contact Us buttons on the service pages lead to the Contact page.
-
-Outside the main menu, the site also published Privacy, Terms, Land Grading, Past Work, Investors, Contractors, Our Process, Review and an older Home Page.
+Contact is in the main menu, and the service pages have their own Contact Us buttons, so a buyer can act from the page that interested them.
 
 ![A Contact Us button on a service page, above the Contact page it leads to](images/contact-path-desktop.jpg)
 
 *Above: the Contact Us button on a service page. Below: the Contact page it opens.*
 
-## 3. Hiring and managing the developer
+### Responsive UX/UI Design
 
-I sourced and managed one outsourced developer and controlled the project budget.
+Service pages rearrange into a single column on a phone, with the navigation behind one menu button.
+
+| Desktop | Phone |
+|---|---|
+| <img src="images/service-page-desktop.jpg" alt="Fee Building page on desktop" width="530"> | <img src="images/service-page-mobile.jpg" alt="Fee Building page on a phone" width="190"> |
+
+The Our Projects page gives buyers and investors the company's work to judge for themselves.
+
+![Projects page on desktop](images/projects-desktop.jpg)
+
+## 3. Contractor Management
+
+I managed contractor procurement, schedule management and budget management for the project. I established clear roles and responsibilities across the project team.
 
 | Me | Developer | Client sponsor |
 |---|---|---|
-| Discovery, requirements and scope | WordPress build | Priorities and decisions |
-| Information architecture and UX | Theme, plugin and technical configuration | Review and feedback |
-| Elementor content and layout edits | | Acceptance |
+| Discovery, requirements and scope | Engineering build of the WordPress site | Priorities and decisions |
+| Information architecture and UX requirements | | Review and feedback |
+| Plugin configuration and Elementor front-end editing | | Acceptance |
 | Developer management, budget, schedule, handover | | |
 
-I did not write the site's code.
+## 4. Stakeholder Management and Website Implementation (WordPress)
 
-## 4. Feedback and change
+The developer reported to me. I reviewed changes with the client and carried their feedback back into the build until they accepted the site.
 
-The developer reported to me, and I reviewed changes with the client until the site was accepted.
+I also configured the plugins and did hands-on front-end editing in Elementor. I rewrote headings and body text across nine pages, removed a testimonial section from Build for Rent and simplified About Us by removing seven buttons.
 
-I also edited content directly. My 43 revisions on 23 and 24 June 2024 rewrote headings and body text across 9 pages, removed a testimonial section from Build for Rent and removed seven buttons from About Us.
+## 5. User Acceptance Testing, Launch and Handover
 
-## 5. Acceptance, launch and handover
-
-Acceptance summary:
+I managed client reviews and coordinated website acceptance and handover with Seth Martin in 2024. The following acceptance criteria document the project requirements.
 
 - The agreed pages are built and reachable from the navigation.
 - Layouts follow the UX design on desktop and phone.
@@ -120,16 +103,18 @@ Acceptance summary:
 - Client feedback is addressed.
 - The client accepts the site and receives the handover.
 
-An example acceptance check for the four services: open each from its menu item and from its home-page card, then compare the page titles. A link can work and still take a prospective client to the wrong service.
+For the four services, a useful check is to open each one from the menu and from its home-page card, then compare the page titles. A link can work and still send a buyer to the wrong service.
 
-The client accepted the site, and it launched in 2024. A later search-optimization phase was not part of this delivery.
+The site launched in 2024, and I handed it over to the client.
 
-### Inquiry capture
+### Lead Generation & CRM Forms
 
-The main lead forms were embedded ClickDimensions CRM forms. The FAQ page had its own Elementor form, with a required email address, set to send an email notification.
+The website incorporated ClickDimensions forms across key service and contact pages. The FAQ page included an Elementor inquiry form configured to send email notifications.
 
-![FAQ inquiry form with name and email fields](images/inquiry-form-desktop.jpg)
+![Contact page lead form with first name, last name, email, phone and message fields](images/contact-form-desktop.jpg)
 
-*Inquiry form on the FAQ page*
+*ClickDimensions lead capture form on the Contact Us page.*
+
+*Evidence note: The requirements table, user stories and acceptance criteria were documented after the 2024 delivery. See the [website exhibits](appendix.md) for additional views.*
 
 [More screens](appendix.md) · [Back to overview](../README.md)

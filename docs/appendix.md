@@ -1,6 +1,8 @@
-# Appendix: more screens
+# UX/UI Design & Website Exhibits
 
-[Back to the case study](case-study.md)
+[Back to the delivery detail](case-study.md)
+
+The following exhibits showcase the website’s responsive design and layout across desktop and mobile devices. They illustrate the navigation, service cards and land acquisition criteria, including layout refinements.
 
 | | Desktop | Phone |
 |---|---|---|
@@ -8,8 +10,8 @@
 | Service cards | <img src="images/service-cards-desktop.jpg" alt="Four service cards side by side" width="530"> | <img src="images/service-cards-mobile.jpg" alt="Service cards stacked" width="190"> |
 | Land buying criteria | <img src="images/criteria-boxes-desktop.jpg" alt="Five criteria in a row" width="530"> | <img src="images/criteria-boxes-mobile.jpg" alt="The same criteria in one column" width="190"> |
 
-## Team cards
+## Team Cards
 
-I designed the team cards to show a name, role and professional profile link. Two of the eight profiles used portraits. The other six used silhouettes.
+I designed the team cards on the About Us page to show each person's name, role and professional profile link.
 
 ![Two team cards on the About Us page](images/team-cards-desktop.jpg)
