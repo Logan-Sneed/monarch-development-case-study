@@ -31,7 +31,7 @@ I conducted stakeholder discovery to understand Monarch's business objectives an
 
 See the [requirements table](docs/case-study.md#1-requirements-analysis).
 
-### Software Development Lifecycle (Web and E-commerce Delivery)
+### Software Development Lifecycle (Web and E-Commerce Delivery)
 
 This was technical project delivery from discovery to handover. My project planning set the order of work, and implementation planning gave client review a route back into the build before acceptance.
 
